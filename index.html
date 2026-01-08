@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <title>Calcolatore Codice Fiscale</title>
+    </head>
+    <body>
+        <h1>Calcolatore Codice Fiscale</h1>
+        <form>
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required><br><br>
+
+            <label for="cognome">Cognome:</label>
+            <input type="text" id="cognome" name="cognome" required><br><br>
+
+            <label for="dataNascita">Data di Nascita:</label>
+            <input type="date" id="dataNascita" name="data_nascita" required><br><br>
+
+            <label for="sesso">Sesso:</label>
+            <select id="sesso" name="sesso" required>
+                <option value="">--Seleziona--</option>
+                <option value="M">Maschile</option>
+                <option value="F">Femminile</option>
+            </select><br><br>
+
+            <button type="button" onclick="CalcolaCodiceFiscale()">Calcola Codice Fiscale</button><br><br>
+
+        </form>
+
+        <div id="result"></div>
+
+        <script src="Code/script.js"></script>
+    </body>
+</html>
