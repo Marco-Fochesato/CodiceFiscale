@@ -24,6 +24,11 @@
                 <option value="F">Femminile</option>
             </select><br><br>
 
+            <label for="comune">Comune di Nascita:</label>
+            <input type="text" id="comune" name="comune" required><br><br>
+
+            <input type="file" id="input_file" value="Scegli file" onchange="Comuni(this)"><br><br>
+
             <button type="button" onclick="CalcolaCodiceFiscale()">Calcola Codice Fiscale</button><br><br>
 
         </form>
